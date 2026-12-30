@@ -1,0 +1,32 @@
+# Build outputs
+**/bin/
+**/obj/
+artifacts/
+release/
+dist/
+
+# Local tools, logs, captures and experiments
+tools/
+logs/
+scratch/
+monitor/
+captures/
+interrupts/
+settings.json
+settings.json.*
+isolation.journal
+*.log
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE folders
+.vs/
+.idea/
+.vscode/
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
